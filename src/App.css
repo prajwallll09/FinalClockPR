@@ -1,0 +1,205 @@
+/* App Background */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #f8fafc, #eef2f7);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Dark Mode */
+.app.dark {
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Dark Mode Card */
+.app.dark .card {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Heading */
+h1 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Dark Heading */
+.app.dark h1 {
+  color: #e2e8f0;
+}
+
+/* Time */
+h2 {
+  font-size: 44px;
+  margin: 12px 0;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 1px;
+}
+
+/* Dark Time */
+.app.dark h2 {
+  color: #f9fafb;
+}
+
+/* Date */
+p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Dark Date */
+.app.dark p {
+  color: #94a3b8;
+}
+
+/* Divider */
+.card::after {
+  content: "";
+  display: block;
+  margin: 20px auto;
+  width: 40px;
+  height: 2px;
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+
+/* Dark Divider */
+.app.dark .card::after {
+  background: #334155;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+/* Toggle Buttons */
+.toggle {
+  margin-bottom: 15px;
+}
+
+.toggle button {
+  margin: 5px;
+}
+
+/* Analog Clock */
+.analog-clock {
+  width: 200px;
+  height: 200px;
+  border: 6px solid #333;
+  border-radius: 50%;
+  position: relative;
+  margin: 20px auto;
+ 
+}
+
+/* Hands */
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: rotate(0deg);
+}
+
+/* Hour Hand */
+.hour {
+  width: 6px;
+  height: 50px;
+  background: #333;
+}
+
+/* Minute Hand */
+.minute {
+  width: 4px;
+  height: 70px;
+  background: #555;
+}
+
+/* Second Hand */
+.second {
+  width: 2px;
+  height: 90px;
+  background: red;
+}
+
+/* Center Dot */
+.center-dot {
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* Numbers */
+.number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Dark mode numbers */
+.app.dark .number {
+  color: #fff;
+}
+
+/* Hover */
+button:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.97);
+}
+
+/* Dark Button */
+.app.dark button {
+  background: #334155;
+  color: #f1f5f9;
+  border: 1px solid #475569;
+}
+
+/* Dark Hover */
+.app.dark button:hover {
+  background: #475569;
+}
